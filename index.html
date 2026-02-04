@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Tips Blog | Android & Laptop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fafb;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 30px 20px;
+    }
+    .header-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+    }
+    nav a {
+      color: #cbd5f5;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+    .hero {
+      background: linear-gradient(to right, #0f172a, #020617);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      color: #cbd5f5;
+      font-size: 18px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 30px;
+    }
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 20px;
+      border-left: 5px solid #38bdf8;
+      padding-left: 12px;
+    }
+    .post {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      margin-bottom: 25px;
+    }
+    .post h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+    .post span {
+      font-size: 13px;
+      color: #6b7280;
+    }
+    .post p {
+      margin-top: 10px;
+      font-size: 15px;
+    }
+    .post a {
+      display: inline-block;
+      margin-top: 12px;
+      color: #0ea5e9;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .post a:hover {
+      text-decoration: underline;
+    }
+    aside {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      height: fit-content;
+    }
+    aside h4 {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+    aside ul {
+      list-style: none;
+    }
+    aside ul li {
+      margin-bottom: 10px;
+    }
+    aside ul li a {
+      text-decoration: none;
+      color: #2563eb;
+      font-size: 14px;
+    }
+    footer {
+      background: #020617;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      nav {
+        margin-top: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <h1>Tech Tips Blog</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Android</a>
+      <a href="#">Laptop</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Smart Tech Tips That Actually Help</h2>
+  <p>Android • Windows • Laptops • Everyday Technology</p>
+</section>
+
+<div class="container">
+  <main>
+    <h2 class="section-title">Latest Posts</h2>
+
+    <div class="post">
+      <h3>10 Android Settings You Should Change Right Now</h3>
+      <span>Android • 5 min read</span>
+      <p>Boost battery life, improve privacy, and make your Android phone faster with these hidden settings.</p>
+      <a href="#">Read More →</a>
+    </div>
+
+    <div class="post">
+      <h3>How to Speed Up a Slow Windows Laptop</h3>
+      <span>Laptop • Windows • 6 min read</span>
+      <p>Your laptop doesn’t need replacement. These simple steps can make it fast again.</p>
+      <a href="#">Read More →</a>
+    </div>
+
+    <div class="post">
+      <h3>Best Free Software Every Student Should Install</h3>
+      <span>Laptop • Software • 4 min read</span>
+      <p>From note‑taking to PDF editing, these free tools are must‑have for students.</p>
+      <a href="#">Read More →</a>
+    </div>
+  </main>
+
+  <aside>
+    <h4>Categories</h4>
+    <ul>
+      <li><a href="#">📱 Android Tips</a></li>
+      <li><a href="#">💻 Laptop Tips</a></li>
+      <li><a href="#">🪟 Windows</a></li>
+      <li><a href="#">🔐 Privacy & Security</a></li>
+    </ul>
+  </aside>
+</div>
+
+<footer>
+  <p>© 2026 Tech Tips Blog • Built with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
